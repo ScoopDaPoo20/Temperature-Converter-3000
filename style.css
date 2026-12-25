@@ -1,0 +1,86 @@
+body {
+    font-family: Helvetica, sans-serif;
+    background: linear-gradient(200deg, rgb(150, 231, 255), rgb(255, 218, 149));
+    min-height: 90vh;
+}
+
+h1 {
+    background: linear-gradient(to right, rgb(255, 30, 30), rgb(30, 30, 255));
+    border-radius: 20px 20px 0 0;
+    font-weight: bold;
+    color: white;
+    padding: 10px;
+    margin-bottom: 45px;
+}
+
+form {
+    background-color: rgb(245, 245, 245, 0.6);
+    text-align: center;
+    margin: 75px auto auto auto;
+    max-width: 500px;
+    height: 500px;
+    border-radius: 20px;
+    box-shadow: 5px 5px 15px rgb(0, 0, 0, 0.3);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+}
+
+#textBox{
+    width: 33%;
+    text-align: center;
+    font-size: 150%;
+    border: 2px solid black;
+    border-radius: 5px;
+    margin-right: 15px;
+}
+
+#textBox:focus {
+    border: 2px solid black;
+    box-shadow: 0 0 5px rgb(0, 0, 0, 0.7);
+    outline: none;
+}
+
+label {
+    font-weight: bold;
+    font-size: 125%;
+}
+
+#fromCelsius,
+#fromKelvin {
+    margin-left: 20px;
+}
+
+#toCelsius,
+#toKelvin {
+    margin-left: 75px;
+}
+
+#arrow {
+    font-size: 300%;
+}
+
+input[type="radio"] {
+  width: 15px;
+  height: 15px;
+}
+
+button {
+    background-color: rgb(255, 30, 30, 0.9);
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-size: 120%;
+    margin-top: 15px;
+    padding: 10px 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: rgba(230, 30, 30, 0.9);
+}
+
+#result {
+    font-size: 200%;
+    font-weight: bold;
+    margin-top: 40px;
+}

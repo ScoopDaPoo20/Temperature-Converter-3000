@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temperature Converter 3000</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form>
+        <h1>Temperature Converter 3000</h1>
+
+        <input type="number" id="textBox" value="0">
+
+        <input type="radio" id="fromFahrenheit" name="unit1">
+        <label for="fromFahrenheit">°F</label>
+        <input type="radio" id="fromCelsius" name="unit1">
+        <label for="fromCelsius">°C</label>
+        <input type="radio" id="fromKelvin" name="unit1">
+        <label for="fromKelvin">K</label>
+
+        <h2 id="arrow">⬇️</h2>
+        <input type="radio" id="toFahrenheit" name="unit2">
+        <label for="toFahrenheit">°F</label>
+        <input type="radio" id="toCelsius" name="unit2">
+        <label for="toCelsius">°C</label>
+        <input type="radio" id="toKelvin" name="unit2">
+        <label for="toKelvin">K</label>
+        <br><br>
+
+        <button type="button" onclick="convert()">Convert</button>
+        <br>
+        <h2 id="result"></h2>
+    </form>
+
+    <script src="script.js"></script>
+</body>
+</html>
